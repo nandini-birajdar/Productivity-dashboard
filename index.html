@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="shortcut icon" href="./favicon_pro.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+</head>
+<body>
+    <div id="main">
+        <!--<nav>
+            <div class="nav-in">
+                <h2>Productivity Dashboard</h2>
+                <div class="theme">
+                    <i class="ri-sun-line"></i>
+                </div>
+            </div>
+        </nav>-->
+        <section class="allElems">
+            <nav>
+                <div class="nav-in">
+                    <h2>Productivity Dashboard</h2>
+                    <div class="theme">
+                        <h4>Change Theme</h4>
+                    </div>
+                </div>
+            </nav>
+            <header>
+                <div class="header1">
+                   <h2>Today</h2> 
+                   <h1>Loading time...</h1>
+                   <h4>Pune (MH)</h4>     
+                </div>
+                <div class="header2">
+                    <h2>20°C</h2>
+                    <h4>Sunny</h4>
+                    <h3 class="heatindex">Precipitation: 0%</h3>
+                    <h3 class="humidity">Humidity: 38%</h3>
+                    <h3 class="wind">Wind: 10 km/h</h3>
+                </div>
+            </header>
+            <div class="allFeatures">
+                <div class="todo elem" id="0">
+                    <img src="https://images.unsplash.com/photo-1662869633285-13fe05236a72?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fDNkJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+                    <h2>To Do List</h2>
+                </div>
+                <div class="daily elem" id="1">
+                    <img src="https://media.istockphoto.com/id/1198271727/photo/abstract-wavy-object.jpg?s=612x612&w=0&k=20&c=CuuC79GvcO06K5EpBeQ2AMO68TkZS8mw9ZydJ2BMfeo=" alt="">
+                    <h2>Daily Planner</h2>
+                </div>
+                <div class="motivation elem" id="2">
+                    <img src="https://cdn.vectorstock.com/i/250p/82/16/paper-cut-abstract-texture-vector-26908216.avif" alt="">
+                    <h2>Motivation</h2>
+                </div>
+                <div class="pomodoro elem" id="3">
+                    <img src="https://images.pexels.com/photos/28812448/pexels-photo-28812448.jpeg" alt="">
+                    <h2>Pomodoro Timer</h2>
+                </div>
+                <div class="goals elem" id="4">
+                    <img src="https://plus.unsplash.com/premium_photo-1675249003499-0570ce14c7b4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8M2QlMjB3YWxscGFwZXJ8ZW58MHx8MHx8fDA%3D" alt="">
+                    <h2>Daily Goals</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="fullElem todo-list-fullpage">
+            <button class="back" id="0">Close</button>
+            <h2>Your Personalised Task List</h2>
+            <div class="todo-container">
+                <div class="addTask">
+                    <form>
+                        <input id="task-input" type="text" placeholder="Enter Task">
+                        <textarea placeholder="Enter Details"></textarea>
+                        <div class="mark-imp">
+                            <input type="checkbox" name="" id="check">
+                            <label for="check">Mark as Important!</label>
+                        </div>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="allTask">
+                                
+                </div>
+            </div>
+        </section>
+        <section class="fullElem daily-planner-fullpage">
+            <button class="back" id="1">Close</button>
+            <h2>Plan Your Day to be more Productive</h2>
+
+            <div class="day-planner">
+                <!--<div class="day-planner-time">
+                    <p>6:00 - 7:00</p>
+                    <input type="text" placeholder="...">
+                </div>
+                <div class="day-planner-time">
+                    <p>7:00</p>
+                    <input type="text" placeholder="...">
+                </div>-->
+            </div>
+
+
+        </section>
+        <section class="fullElem motivational-fullpage">
+            <button class="back" id="2">Close</button>
+            <div class="motivation-fullPage-container">
+                <div class="motivation-container">
+                <div class="motivation-wrapper">
+                    <img src="./icons8-quotes-64 .png" alt="">
+                    <div class="motivation-1">
+                        <h2>Quote of the Day</h2>
+                    </div>
+                    <div class="motivation-2">
+                        <h1></h1>
+                    </div>
+                    <div class="motivation-3">
+                        <h2></h2>
+                    </div>
+                </div>            
+            </div>
+            </div>
+        </section>
+        <section class="fullElem pomodoro-fullpage">
+            <button class="back" id="3">Close</button>
+            <h2>Study with me!</h2>
+            <div class="session">Work Session</div>
+            <div class="pomo-timer">
+                <h1>25:00</h1>
+                <button class="start-timer">Start</button>
+                <button class="pause-timer">Pause</button>
+                <button class="reset-timer">Reset</button>
+
+            </div>
+
+        </section>
+        <section class="fullElem daily-goals-fullpage">
+            <button class="back" id="4">Close</button>
+            <div class="daily-goals-heading">
+                <div>
+                    <h2>Daily Goals</h2>
+                    <p>Pick a few measurable wins and track your progress through the day.</p>
+                </div>
+                <button class="reset-goals" type="button">Reset Goals</button>
+            </div>
+            <div class="daily-goals-container">
+                <form class="daily-goals-form">
+                    <label for="goal-input">Goal</label>
+                    <input id="goal-input" type="text" placeholder="Read, revise, workout...">
+
+                    <label for="goal-target">Target</label>
+                    <input id="goal-target" type="number" min="1" value="1">
+
+                    <label for="goal-unit">Unit</label>
+                    <input id="goal-unit" type="text" placeholder="chapters, hours, glasses">
+
+                    <button type="submit">Add Goal</button>
+                </form>
+                <div class="daily-goals-list"></div>
+            </div>
+        </section>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
