@@ -327,9 +327,7 @@ header .header2 h3{
 
 
 
-.daily-planner-fullpage{
-    /*display: block;*/ 
-    /*display: none; from chatgpt*/
+.daily-planner-fullpage{ 
     position: relative;
 }
 
@@ -378,10 +376,7 @@ header .header2 h3{
 }
 
 .motivational-fullpage{
-    /*display: block;*/
-    /*position: relative;          */
     position: absolute;
-
 }
 
 .motivation-fullPage-container{
@@ -402,7 +397,6 @@ header .header2 h3{
     content: '';
     height: 100%;
     width: 100%;
-    /*position: absolute;*/
     background-color: var(--tri1);
     border-radius: 50px;
     scale: 1.15;
@@ -465,7 +459,6 @@ header .header2 h3{
 }
 
 .pomodoro-fullpage{
-    /* display: block;*/
     position: absolute;
 }
 .pomodoro-fullpage h2{
@@ -667,9 +660,6 @@ header .header2 h3{
 /* Navigation */
 
 nav{
-    /*position: fixed;
-    top: 0;
-    z-index: 99;*/
     height: 57px;
     width: 100%;
     margin-top: 10px;
